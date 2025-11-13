@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 9 - Array de Nomes</title>
+</head>
+<body>
+  <h1>Exercício 9</h1>
+  <ul id="lista"></ul>
+ 
+  <script>
+    let nomes = [];
+    for (let i = 1; i <= 5; i++) {
+      let nome = prompt(`Digite o ${i}º nome:`);
+      nomes.push(nome);
+    }
+ 
+    let listaHTML = "";
+    for (let nome of nomes) {
+      listaHTML += `<li>${nome}</li>`;
+    }
+ 
+    document.getElementById("lista").innerHTML = listaHTML;
+  </script>
+ 
+  <a href="index.html">Voltar para a página principal</a>
+</body>
+</html>
+ 

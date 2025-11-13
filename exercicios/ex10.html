@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 10 - Objeto Pessoa</title>
+</head>
+<body>
+  <h1>Exercício 10</h1>
+  <p id="info"></p>
+ 
+  <script>
+    let pessoa = {
+      nome: prompt("Digite o nome:"),
+      idade: Number(prompt("Digite a idade:")),
+      cidade: prompt("Digite a cidade:")
+    };
+ 
+    document.getElementById("info").innerHTML =
+      `Nome: ${pessoa.nome}<br>Idade: ${pessoa.idade}<br>Cidade: ${pessoa.cidade}`;
+  </script>
+ 
+  <a href="index.html">Voltar para a página principal</a>
+</body>
+</html>
+
+
+
+index.html
